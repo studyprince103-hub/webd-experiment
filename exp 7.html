@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Navigation Menu</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+
+    .outer-box {
+      border: 1.5px solid #000000;
+      padding: 8px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .header-bar {
+      display: block;
+      background-color: #d9d9d9;
+      text-align: center;
+      padding: 8px 10px;
+      margin-bottom: 14px;
+      font-size: 16px;
+    }
+
+    .header-bar span.red {
+      color: #d9534f;
+    }
+
+    .inline-row {
+      margin-bottom: 10px;
+    }
+
+    .inline-row a {
+      display: inline;
+      background-color: #cde3ef;
+      color: #0000ee;
+      text-decoration: underline;
+      padding: 4px 6px;
+      margin-right: 4px;
+      font-size: 15px;
+    }
+
+    .inline-block-row {
+      margin-bottom: 8px;
+    }
+
+    .inline-block-row a {
+      display: inline-block;
+      background-color: #96d196;
+      color: #0000ee;
+      text-decoration: underline;
+      padding: 4px 6px;
+      margin-right: 4px;
+      font-size: 15px;
+    }
+
+    .clear-fix {
+      clear: both;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="outer-box">
+    <div class="header-bar">
+      My <span class="red">Website</span> Navigation
+    </div>
+
+    <div class="inline-row">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <div class="inline-block-row">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#profile">Profile</a>
+      <a href="#messages">Messages</a>
+      <a href="#logout">Logout</a>
+    </div>
+
+    <div class="clear-fix"></div>
+  </div>
+
+</body>
+</html>
