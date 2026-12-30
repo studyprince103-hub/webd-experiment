@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Registration Form</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Mobile Number:</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" required>
+
+            <label>Gender:</label>
+            <div class="gender">
+                <input type="radio" name="gender" value="Male"> Male
+                <input type="radio" name="gender" value="Female"> Female
+                <input type="radio" name="gender" value="Other"> Other
+            </div>
+
+            <label>Course Selection:</label>
+            <select required>
+                <option value="">Select Course</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>MCA</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea rows="4" placeholder="Enter your address"></textarea>
+
+            <label>Upload Photograph:</label>
+            <input type="file" accept="image/*">
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset" class="reset">Reset</button>
+            </div>
+        </form>
+    </div>
+    <footer>
+        <p>Name:- Prince Kumar</p>
+        <p>class:- AIML-4</p>
+        <p> ad no.:2026B15310010</p>
+    </footer>
+
+</body>
+</html>
